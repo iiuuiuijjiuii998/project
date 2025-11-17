@@ -1,0 +1,575 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مذاق الملكة</title>
+<style>
+/* @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap'); 
+*/
+:root{
+  --beige:#F3E8DF;
+  --oud:#5A2E21; /* لون عودي غامق */
+  --muted:#80624F;
+  --card:#fffaf4;
+  --accent:#5A2E21; /* استخدام العودي كلون رئيسي */
+  --radius:12px;
+}
+body{
+  margin:0;
+  /* font-family:"Tajawal",sans-serif; */
+  background:var(--beige);
+  color:var(--oud);
+  direction:rtl;
+}
+header{
+  background:var(--card);
+  padding:20px 15px 15px;
+  text-align:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+.logo-container {
+    padding-bottom: 10px;
+}
+.logo-img {
+    max-width: 150px; /* لضمان ظهور الشعار بشكل مناسب */
+    height: auto;
+}
+h1{margin:0;color:var(--oud); font-size: 2em;}
+h2{color:var(--accent); border-bottom: 2px solid var(--beige); padding-bottom: 5px;}
+nav{
+  margin-top:15px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+}
+nav a{
+  text-decoration:none;
+  color:#fff;
+  background:var(--oud);
+  padding:8px 14px;
+  border-radius:8px;
+  font-weight:bold;
+  transition: background 0.3s;
+}
+nav a:hover {
+    background: var(--muted);
+}
+section{
+  background:var(--card);
+  margin:15px;
+  padding:20px;
+  border-radius:var(--radius);
+  box-shadow:0 4px 10px rgba(0,0,0,0.03);
+}
+.menu-item{
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px solid #eee;
+  padding:8px 0;
+  align-items: center;
+}
+.menu-item:last-child{border-bottom:none;}
+.menu-item label{cursor:pointer; display: flex; align-items: center;}
+.menu-item input{margin-left:8px; transform: scale(1.2);}
+.price{color:var(--accent); font-weight: bold;}
+.order{
+  position:fixed;
+  bottom:0;left:0;right:0;
+  background:var(--card);
+  border-top:1px solid #ddd;
+  padding:12px 15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+.order span {
+    color: var(--oud);
+    font-weight: bold;
+}
+button{
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  padding:12px 18px;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+  transition: background 0.3s;
+}
+button:hover {
+    background: var(--muted);
+}
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  margin-top:15px;
+}
+input,select{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-size: 1em;
+  color: var(--oud);
+}
+footer{
+  text-align:center;
+  font-size:13px;
+  color:var(--muted);
+  margin:40px 0 80px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="IMG_5418.jpeg" alt="شعار مذاق الملكة" class="logo-img">
+    </div>
+  <h1>مذاق الملكة</h1>
+  <p>توصيل داخل الكلية التقنية للبنات بالطائف — خدمة سريعة وفاخرة</p>
+  <nav>
+    <a href="#cakes">قطع الكيك</a>
+    <a href="#drinks">المشروبات</a>
+    <a href="#sandwiches">السندويشات والسلطات</a>
+    <a href="#meals">الوجبات</a>
+    <a href="#bakery">المخبوزات</a>
+    <a href="#distribution">التوزيعات</a>
+    <a href="#order">نموذج الطلب</a>
+  </nav>
+</header>
+
+<section id="cakes">
+  <h2>قسم قطع الكيك</h2>
+  <div class="menu-item"><label><input type="checkbox" value="علبة حلا الملكة بالحليب">علبة حلا الملكة بالحليب</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تراميسو أوريو">تراميسو أوريو</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة لاتيه كيك">علبة لاتيه كيك</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة مالتيزر كريم">علبة مالتيزر كريم</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بودينغ شوكولا">بودينغ شوكولا</label><span class="price">6 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيت كات">قطعة كيت كات</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك شيشاني بالعسل">قطعة كيك شيشاني بالعسل</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطع كيك تراميسو">قطع كيك تراميسو</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك ميلكا مربعة">قطعة كيك ميلكا مربعة</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك فيلفت توت">قطعة كيك فيلفت توت</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة شوكولا جلاكسي">قطعة شوكولا جلاكسي</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="صنف خاص">صنف خاص</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قشطوطة رز بحليب و مانجو">قشطوطة رز بحليب و مانجو</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قشطوطة رز بحليب و نوتيلا">قشطوطة رز بحليب و نوتيلا</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="موس سنيكرز">موس سنيكرز</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك فراولة vip">قطعة كيك فراولة vip</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة تشيز توت دائري">قطعة تشيز توت دائري</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة ترايفل مانجو">قطعة ترايفل مانجو</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سوفلية شوكولا">سوفلية شوكولا</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطع كيك بلاك فورست">قطع كيك بلاك فورست</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="روزبيري تشيز">روزبيري تشيز</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك نوتيلا">قطعة كيك نوتيلا</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ميني براونيز">ميني براونيز</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك التفاح والبسكوت">قطعة كيك التفاح والبسكوت</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تارت ملفيه فراولة">تارت ملفيه فراولة</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة مانجو فانيليا">قطعة مانجو فانيليا</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة فراولة فانيليا">قطعة فراولة فانيليا</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تارت راسبيري صغير">تارت راسبيري صغير</label><span class="price">10 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ماريتوزو سادة">ماريتوزو سادة</label><span class="price">10.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك سويسرول شوكولا">كيك سويسرول شوكولا</label><span class="price">6 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="حلا الهبة بالنارجين">حلا الهبة بالنارجين</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان يوزو">كيك كان يوزو</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان مانجو">كيك كان مانجو</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان كراميل">كيك كان كراميل</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان ستروبري">كيك كان ستروبري</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان كرانبيري">كيك كان كرانبيري</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان بلاك بيري">كيك كان بلاك بيري</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان كاروت سولتي">كيك كان كاروت سولتي</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان ماتيلدا شوكلت">كيك كان ماتيلدا شوكلت</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة ماتيلدا كيك">قطعة ماتيلدا كيك</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك لابوبو">قطعة كيك لابوبو</label><span class="price">29 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك كان اورانج">كيك كان اورانج</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة تشيز اوريو مستطيلة">قطعة تشيز اوريو مستطيلة</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة سنيكرز هوني كيك">علبة سنيكرز هوني كيك</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة كيندر هوني كيك">علبة كيندر هوني كيك</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تشيز كيك ياباني">تشيز كيك ياباني</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تشيز كيك توت مثلث">تشيز كيك توت مثلث</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة اورانج شوكلت كيك">قطعة اورانج شوكلت كيك</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك باونتي">قطعة كيك باونتي</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة كيك فيريرو روشيه">قطعة كيك فيريرو روشيه</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="رافيلو مون لايت قطعة">رافيلو مون لايت قطعة</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة تراميسو كيك">علبة تراميسو كيك</label><span class="price">14 ر.س</span></div>
+</section>
+
+<section id="drinks">
+  <h2>قسم المشروبات</h2>
+  <div class="menu-item"><label><input type="checkbox" value="ديتوكس صن شاين">ديتوكس صن شاين</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ريد فيجن ديتوكس">ريد فيجن ديتوكس</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سبرينغ ديتوكس">سبرينغ ديتوكس</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="عصير برتقال فريش">عصير برتقال فريش</label><span class="price">6 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ديتوكس اناناس">ديتوكس اناناس</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ديتوكس الصيف">ديتوكس الصيف</label><span class="price">10 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ماتشا سويت لاتيه">ماتشا سويت لاتيه</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="شاي احمر">شاي احمر</label><span class="price">4 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="اسبريسو">اسبريسو</label><span class="price">9 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="شاي اخضر ليمون/نعناع">شاي اخضر (ليمون - نعناع)</label><span class="price">4 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كباتشينو">كباتشينو</label><span class="price">11 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="شاي كرك">شاي كرك</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سبانيش لاتيه">سبانيش لاتيه</label><span class="price">13 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس تي ريد بيري">ايس تي ريد بيري</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="فلات وايت">فلات وايت</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بابونج">بابونج</label><span class="price">5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كوفي لاتيه">كوفي لاتيه</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس تي خوخ">ايس تي خوخ</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="موكا كافي">موكا كافي</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="موهيتو بلوبيري">موهيتو بلوبيري</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="هوت شوكلت">هوت شوكلت</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="موهيتو ريدبيري">موهيتو ريدبيري</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ميكاتو">ميكاتو</label><span class="price">11 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="موهيتو بطيخ">موهيتو بطيخ</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كورتادو">كورتادو</label><span class="price">12 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="إضافة نكهة">إضافة نكهة</label><span class="price">4 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قهوة تركي">قهوة تركي</label><span class="price">11 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="إضافة كريمة">إضافة كريمة</label><span class="price">4 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="هوت ماتشا فانيليا او وايت موكا">هوت ماتشا فانيليا او وايت موكا</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قهوة اليوم">قهوة اليوم</label><span class="price">10 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="V60">V60</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كوب ماء حار">كوب ماء حار</label><span class="price">2 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="نسكافيه حليب">نسكافيه حليب</label><span class="price">4 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كوب ثلج كبير">كوب ثلج كبير</label><span class="price">5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ماتشا لاتيه ساخن">ماتشا لاتيه ساخن</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كوب ثلج صغير">كوب ثلج صغير</label><span class="price">4 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="فراباتشينو فانيلا / كراميل / شوكلت">فراباتشينو (فانيلا - كراميل - شوكلت)</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ثلج بدون كوب">ثلج بدون كوب</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="امريكانو">امريكانو</label><span class="price">11 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="هوت شوكلت الملكة بالمارشميلو">هوت شوكلت الملكة بالمارشميلو</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="امريكانو مبخر">امريكانو مبخر</label><span class="price">11 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قهوة سعودية">قهوة سعودية</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس امريكانو">ايس امريكانو</label><span class="price">11 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قارورة عصير طبيعي بالالياف - برتقال مع الجزر">قارورة عصير طبيعي بالالياف - برتقال مع الجزر</label><span class="price">8.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس وايت موكا">ايس وايت موكا</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="غازيات 250 مل">غازيات 250 مل</label><span class="price">1 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس سبانيش لاتيه">ايس سبانيش لاتيه</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كود رد 250 مل">كود رد 250 مل</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس لاتيه">ايس لاتيه</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="زجاجة موية 330 ملي">زجاجة موية 330 ملي</label><span class="price">2 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس موكا">ايس موكا</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="عصير المراعي 200 ملي برتقال">عصير المراعي 200 ملي برتقال</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس شوكلت">ايس شوكلت</label><span class="price">13 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="عصير المراعي 200 ملي مشكل">عصير المراعي 200 ملي مشكل</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس كراميل ميكاتو">ايس كراميل ميكاتو</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="عصير المراعي 200 ملي توت">عصير المراعي 200 ملي توت</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس شيكين فانيلا">ايس شيكين فانيلا</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="عصير المراعي 200 ملي تفاح">عصير المراعي 200 ملي تفاح</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس شيكين وايت موكا">ايس شيكين وايت موكا</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="عصير المراعي 200 ملي مانجو">عصير المراعي 200 ملي مانجو</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس فراباتشينو">ايس فراباتشينو</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قارورة ماء 0.6 مل">قارورة ماء 0.6 مل</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ثلاجة قهوة عربي سعودية">ثلاجة قهوة عربي سعودية</label><span class="price">36 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ميرندا مشروب غازي حمضيات">ميرندا مشروب غازي حمضيات</label><span class="price">5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كوب كركديه مع الثلج">كوب كركديه مع الثلج</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="حمضيات ميرندا 330 عرض">حمضيات ميرندا 330 عرض</label><span class="price">5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كود ريد 185 ملي">كود ريد 185 ملي</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ميرندا 242 ميلي">ميرندا 242 ميلي</label><span class="price">1 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="هوت وايت موكا">هوت وايت موكا</label><span class="price">13 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ميرندا برتقال 245 ملي">ميرندا برتقال 245 ملي</label><span class="price">1 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ايس ماتشا فانيليا او وايت موكا">ايس ماتشا فانيليا او وايت موكا</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ديو ماونتن 245 ملي">ديو ماونتن 245 ملي</label><span class="price">1 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="هوت شوكلت 200 غرام">هوت شوكلت 200 غرام</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قمر الدين">قمر الدين</label><span class="price">1 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ثلاجة قهوة عربي خاصة كلية">ثلاجة قهوة عربي خاصة كلية</label><span class="price">16 ر.س</span></div>
+</section>
+
+<section id="sandwiches">
+  <h2>قسم السندويشات والسلطات</h2>
+  <div class="menu-item"><label><input type="checkbox" value="باربكيو تشكن برجر">باربكيو تشكن برجر</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة سلطة الجرجير">علبة سلطة الجرجير</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سلطة البطاطا الحلوة مع الشمندر">سلطة البطاطا الحلوة مع الشمندر</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة سلطة سيزر">علبة سلطة سيزر</label><span class="price">11.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سلطة يوناني">سلطة يوناني</label><span class="price">21 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة فتوش">علبة فتوش</label><span class="price">9 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سلطة المعكرونة الايطالي">سلطة المعكرونة الايطالي</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة تبولة">علبة تبولة</label><span class="price">9 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندوتش تشكن ترياكي">ساندوتش تشكن ترياكي</label><span class="price">20 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="وجبة زهره بالطحينة">وجبة زهره بالطحينة</label><span class="price">9 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بار خضار">بار خضار</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="صامولي حلوم محمص">صامولي حلوم محمص</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="فيليه زنجر">فيليه زنجر</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندويش جبنة حلوم شاربون">ساندويش جبنة حلوم شاربون</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندوتش جمبري مقلي">ساندوتش جمبري مقلي</label><span class="price">19.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سميت الاجبان الثلاثة">سميت الاجبان الثلاثة</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تورتيلا دجاج تكا">تورتيلا دجاج تكا</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ميني شيش طاووق">ميني شيش طاووق</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ميني زنجر ساندويش">ميني زنجر ساندويش</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندويش ميني فلافل">ساندويش ميني فلافل</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="شباته بر">شباته بر</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة حمص">علبة حمص</label><span class="price">9 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة متبل">علبة متبل</label><span class="price">9 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة بابا غنوج">علبة بابا غنوج</label><span class="price">9 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كلوب ساندوتش حلوم مشوي و زعتر">كلوب ساندوتش حلوم مشوي و زعتر</label><span class="price">10 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كلوب دجاج مكسيكي">كلوب دجاج مكسيكي</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندويش سيزر">ساندويش سيزر</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="راب جبنة الحلوم و القشقوان و الزعتر">راب جبنة الحلوم و القشقوان و الزعتر</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سندويش تورتيلا دجاج سبايسي">سندويش تورتيلا دجاج سبايسي</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندويش تشيباتا جبن">ساندويش تشيباتا جبن</label><span class="price">11.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تورتيلا فلافل">تورتيلا فلافل</label><span class="price">10 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندويش بيض">ساندويش بيض</label><span class="price">9.75 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سندويش تورتيلا بالدجاج">سندويش تورتيلا بالدجاج</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سندويش تونا ميني">سندويش تونا ميني</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سندويش فاهيتا">سندويش فاهيتا</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سندويش شاورما">سندويش شاورما</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سندويش ديك رومي ميني">سندويش ديك رومي ميني</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تشكن كركرز">تشكن كركرز</label><span class="price">10 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندوتش فلافل بخلطة الطحينة">ساندوتش فلافل بخلطة الطحينة</label><span class="price">7.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندويتش زنجر فيليه">ساندويتش زنجر فيليه</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كلوب فوكاشيا دجاج">كلوب فوكاشيا دجاج</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="صوص زبادي">صوص زبادي</label><span class="price">4 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سلطة الحلوم مع الرمان">سلطة الحلوم مع الرمان</label><span class="price">17 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ساندوتش البيض و التركي">ساندوتش البيض و التركي</label><span class="price">15 ر.س</span></div>
+</section>
+
+<section id="meals">
+  <h2>قسم الوجبات</h2>
+  <div class="menu-item"><label><input type="checkbox" value="مسخن أردني">مسخن أردني</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مكرونة نودلز صيني">مكرونة نودلز صيني</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="وجبة سمك بروشيت">وجبة سمك بروشيت</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كرات البطاطس بالكريمة">كرات البطاطس بالكريمة</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="وجبة رز برياني مع الدجاج 450 غرام">وجبة رز برياني مع الدجاج 450 غرام</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="دجاج تكا مسالا مع الارز">دجاج تكا مسالا مع الارز</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بشميل اللحم">بشميل اللحم</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بشميل دجاج">بشميل دجاج</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="لازانيا اللحم">لازانيا اللحم</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="لازانيا دجاج">لازانيا دجاج</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سباغيتي الفريدو">سباغيتي الفريدو</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="وجبة كشري">وجبة كشري</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مكرونة بولونيز دجاج">مكرونة بولونيز دجاج</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="فتة باذنجان">فته باذنجان</label><span class="price">16 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="وجبة كباب دجاج مع الارز">وجبة كباب دجاج مع الارز</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تكا فرايز">تكا فرايز</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كرات دجاج مع صوص الشيدر">كرات دجاج مع صوص الشيدر</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ديناميت شرمب">ديناميت شرمب</label><span class="price">19 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سوشي كرامبل">سوشي كرامبل</label><span class="price">40 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="اصابع الدجاج والجبنة">اصابع الدجاج والجبنة</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="شيش بالصوص الايطالي">شيش بالصوص الايطالي</label><span class="price">15.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تشكن فرايز 2">تشكن فرايز 2</label><span class="price">18.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="رادش مشروم فرايز">رادش مشروم فرايز</label><span class="price">15.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="اكسترا صوص">اكسترا صوص</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مكرونة بنا كرسبي">مكرونة بنا كرسبي</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="باكت دجاج ناشفل كرسبي">باكت دجاج ناشفل كرسبي</label><span class="price">12.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تشيكن سوفت بان بالشوفان">تشيكن سوفت بان بالشوفان</label><span class="price">15.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تشيز سوفت بان بالشوفان">تشيز سوفت بان بالشوفان</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مكرونة بيستو بالدجاج">مكرونة بيستو بالدجاج</label><span class="price">18 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="دجاج صيني">دجاج صيني</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سوشي">سوشي</label><span class="price">40 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بطاطا حارة">بطاطا حارة</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="تشكن فرايز">تشكن فرايز</label><span class="price">15 ر.س</span></div>
+</section>
+
+<section id="bakery">
+  <h2>قسم المخبوزات</h2>
+  <div class="menu-item"><label><input type="checkbox" value="علبة حلا مالح خشخش">علبة حلا مالح خشخش</label><span class="price">14 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة شريط مكسرات 6 حبة">علبة شريط مكسرات 6 حبة</label><span class="price">9.25 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كروسان الجبنة">كروسان الجبنة</label><span class="price">4.75 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة انكليش كيك شوكولا - مغلفة">قطعة انكليش كيك شوكولا - مغلفة</label><span class="price">9.25 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة بسكوت بالتمر صغير">علبة بسكوت بالتمر صغير</label><span class="price">7.84 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="حبة معمول بر سميد بالتمر مغلفة">حبة معمول بر سميد بالتمر مغلفة</label><span class="price">9.25 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="قطعة انكليش كيك فانيليا - مغلفة">قطعة انكليش كيك فانيليا - مغلفة</label><span class="price">9.25 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مفن كيك مغلف">مفن كيك مغلف</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بيتزا ايطالي نابوليتانا 80 غم">بيتزا ايطالي نابوليتانا 80 غم</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سندويش دجاج مع الجبن الشيدر">سندويش دجاج مع الجبن الشيدر</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="ليوناردو كوكيز تشيوي">ليوناردو كوكيز تشيوي</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="دانيش التفاح مع الجوز">دانيش التفاح مع الجوز</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="دانيش بالفوندان">دانيش بالفوندان</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="دانيش شوكلا نوتيلا و اللوز">دانيش شوكلا نوتيلا و اللوز</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="دانيش فواكة صغيرة">دانيش فواكة صغيرة</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="دانيش فواكة وردة">دانيش فواكة وردة</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="دانيش فواكهة دائري">دانيش فواكهة دائري</label><span class="price">8 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="خبز الكيتو">خبز الكيتو</label><span class="price">3.25 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="حبة كروسان جبن مغلفة">حبة كروسان جبن مغلفة</label><span class="price">3.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="حبة مثلث مغلفة">حبة مثلث مغلفة</label><span class="price">2.75 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="حبة بيتزا مغلفة">حبة بيتزا مغلفة</label><span class="price">2.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="حبة فطيرة جبن مستطيلة مغلفة">حبة فطيرة جبن مستطيلة مغلفة</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="فطيرة خضار مستطيل مغلف">فطيرة خضار مستطيل مغلف</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك سويسرول">كيك سويسرول</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيك سويسرول فراولة مغلفة">كيك سويسرول فراولة مغلفة</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="فطيرة الزعتر المغلفة">فطيرة الزعتر المغلفة</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="صامولي جبن سائل مغلف">صامولي جبن سائل مغلف</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="فطيرة جبن كريم مغلفة">فطيرة جبن كريم مغلفة</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="سميت بالسمسم دائري">سميت بالسمسم دائري</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="حبة معمول سميد بالتمر مغلفة">حبة معمول سميد بالتمر مغلفة</label><span class="price">3 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة مذاق الملكة لوتس مقرمش 200">علبة مذاق الملكة لوتس مقرمش 200</label><span class="price">9 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="اصابع موالح 250 غم">اصابع موالح 250 غم</label><span class="price">6 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيس باتون ساليه - سادة">كيس باتون ساليه - سادة</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيس باتون ساليه - بالحبة السوداء">كيس باتون ساليه - بالحبة السوداء</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيس باتون ساليه - روز ميري">كيس باتون ساليه - روز ميري</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيس ساليزون بالشطة">كيس ساليزون بالشطة</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كيس ساليزون بالسمسم">كيس ساليزون بالسمسم</label><span class="price">7 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بتفور شوكولا فستق">بتفور شوكولا فستق</label><span class="price">11.01 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بيتزا مصري">بيتزا مصري</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كروسان فيونكة">كروسان فيونكة</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="كروسان فيونكة راسبيري">كروسان فيونكة راسبيري</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="بوبو شيوي كوكيز">بوبو شيوي كوكيز</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة بقلاوة فاخرة سكر اقل صغير">علبة بقلاوة فاخرة سكر اقل صغير</label><span class="price">20.25 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="علبة معمول مشكل 250">علبة معمول مشكل 250</label><span class="price">23.49 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="شابورة فاخرة بالحليب">شابورة فاخرة بالحليب</label><span class="price">11.5 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="الاسكتلندي">الاسكتلندي</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش توشكا">مناقيش توشكا</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش لحمة ناعمة مع الخضار">مناقيش لحمة ناعمة مع الخضار</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش محمرة و قشقوان">مناقيش محمرة و قشقوان</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش لبنة و زيتون">مناقيش لبنة و زيتون</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش جبنة حلوم">مناقيش جبنة حلوم</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش بيض بالجبن">مناقيش بيض بالجبن</label><span class="price">15 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش لبنة بالعسل">مناقيش لبنة بالعسل</label><span class="price">12.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش زعتر">مناقيش زعتر</label><span class="price">11.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش زعتر و لبنة">مناقيش زعتر و لبنة</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش محمرة">مناقيش محمرة</label><span class="price">10.99 ر.س</span></div>
+  <div class="menu-item"><label><input type="checkbox" value="مناقيش جبن شامية">مناقيش جبن شامية</label><span class="price">10.99 ر.س</span></div>
+</section>
+
+<section id="distribution">
+    <h2>قسم التوزيعات والحلويات المعبأة</h2>
+    <div class="menu-item"><label><input type="checkbox" value="علبة سلطة فواكة حجم ميني 2">علبة سلطة فواكة حجم ميني 2</label><span class="price">18 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة اناناس قطع طازجة كبيرة">علبة اناناس قطع طازجة كبيرة</label><span class="price">18 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة مانجو قطع طازجة كبيرة">علبة مانجو قطع طازجة كبيرة</label><span class="price">18 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة حبحب قطع طازجة كبيرة">علبة حبحب قطع طازجة كبيرة</label><span class="price">10 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة كنتالوب قطع طازجة كبيرة">علبة كنتالوب قطع طازجة كبيرة</label><span class="price">10 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة فراولة قطع طازجة كبيرة">علبة فراولة قطع طازجة كبيرة</label><span class="price">18 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة رمان طازجة كبيرة">علبة رمان طازجة كبيرة</label><span class="price">8.5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة عنب احمر طازجة كبيرة">علبة عنب احمر طازجة كبيرة</label><span class="price">10 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="بوب كورن شوكولا بيضاء">بوب كورن شوكولا بيضاء</label><span class="price">14 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة دراجيه لوز صغير">علبة دراجيه لوز صغير</label><span class="price">14 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة راسبيري مالتيزر">علبة راسبيري مالتيزر</label><span class="price">19.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة مارشميلو فراولة">علبة مارشميلو فراولة</label><span class="price">19.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة مارشميلو راسبيري">علبة مارشميلو راسبيري</label><span class="price">19.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة مارشميلو فانيليا">علبة مارشميلو فانيليا</label><span class="price">14 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة دراجيه القهوة المحمصة صغير">علبة دراجيه القهوة المحمصة صغير</label><span class="price">19.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة مارشميلو مانجو">علبة مارشميلو مانجو</label><span class="price">19.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة دراجيه القهوة المحمصة 85 غم">علبة دراجيه القهوة المحمصة 85 غم</label><span class="price">18 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة دراجيه راسبيري بالبندق صغير">علبة دراجيه راسبيري بالبندق صغير</label><span class="price">18 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة براونيز شوكلا صغير">علبة براونيز شوكلا صغير</label><span class="price">19.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="بريتزل بالشوكولاته">بريتزل بالشوكولاته</label><span class="price">14.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="بريتزل بالشوكولا البيضاء">بريتزل بالشوكولا البيضاء</label><span class="price">14.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="بريتزل شوكولا راسبيري">بريتزل شوكولا راسبيري</label><span class="price">14.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة دراجيه البندق المحمص صغير">علبة دراجيه البندق المحمص صغير</label><span class="price">19.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة دراجيه كراميل بالبندق المحمص">علبة دراجيه كراميل بالبندق المحمص</label><span class="price">19.75 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة دراجيه راسبيري بالبندق 80 غرام">علبة دراجيه راسبيري بالبندق 80 غرام</label><span class="price">16 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة دراجيه كراميل">علبة دراجيه كراميل</label><span class="price">16 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة براونيز شوكلا">علبة براونيز شوكلا</label><span class="price">14 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="ميلك شوكلت - امبريلا">ميلك شوكلت - امبريلا</label><span class="price">5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة مالتيزر">علبة مالتيزر</label><span class="price">14.8 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة شوكولا مالتيزر بيضاء">علبة شوكولا مالتيزر بيضاء</label><span class="price">14.8 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="كيس مالتيزر مشكل">كيس مالتيزر مشكل</label><span class="price">5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="كيس بوب كورن مشكل">كيس بوب كورن مشكل</label><span class="price">5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="بيوتيل كوفي">بيوتيل كوفي</label><span class="price">6.99 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="شمع فشاش ميني حبه واحده">شمع فشاش ميني حبه واحده</label><span class="price">6 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="شمعه مع كتابه كريمه">شمعه مع كتابه كريمه</label><span class="price">3.5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="حبة شوكولا دارك">حبة شوكولا دارك</label><span class="price">2 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="ون قيفت فلاور">ون قيفت فلاور</label><span class="price">14 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="كيس روزبيري كراميل">كيس روزبيري كراميل</label><span class="price">5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="راسبيري كراميل">راسبيري كراميل</label><span class="price">5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="ستروبيري كراميل">ستروبيري كراميل</label><span class="price">5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="كراميل الملكة">كراميل الملكة</label><span class="price">10 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="ون فلاور بوكيه">ون فلاور بوكيه</label><span class="price">19 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="بار شوكولا كنافة بالفستق">بار شوكولا كنافة بالفستق</label><span class="price">10.5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="توزيعة الحقيبة">توزيعة الحقيبة</label><span class="price">5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="بيوتيل كراميل">بيوتيل كراميل</label><span class="price">5 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="حبة سوفت براونيز">حبة سوفت براونيز</label><span class="price">7.85 ر.س</span></div>
+    <div class="menu-item"><label><input type="checkbox" value="علبة مارشميلو زعفران">علبة مارشميلو زعفران</label><span class="price">15 ر.س</span></div>
+</section>
+
+<section id="order">
+  <h2>نموذج الطلب</h2>
+  <form id="orderForm">
+    <input type="text" id="name" placeholder="اسم المتدربة / المدربة" required>
+    <input type="text" id="room" placeholder="رقم القاعة" required>
+    <select id="payment">
+      <option value="كاش">الدفع كاش</option>
+      <option value="Apple Pay">Apple Pay</option>
+    </select>
+    <button type="button" onclick="sendOrder()">إرسال الطلب عبر واتساب</button>
+  </form>
+</section>
+
+<div class="order">
+  <span>عدد الأصناف: <span id="count">0</span></span>
+  <span>الإجمالي: <span id="total">0 ر.س</span></span>
+</div>
+
+<footer>© 2025 مطعم مذاق الملكة — داخل الكلية</footer>
+
+<script>
+const prices = {
+  // قسم الكيك
+  "علبة حلا الملكة بالحليب": 17, "تراميسو أوريو": 17, "علبة لاتيه كيك": 17, "علبة مالتيزر كريم": 17, "بودينغ شوكولا": 6, "قطعة كيت كات": 8, "قطعة كيك شيشاني بالعسل": 14, "قطع كيك تراميسو": 14, "قطعة كيك ميلكا مربعة": 15, "قطعة كيك فيلفت توت": 14, "قطعة شوكولا جلاكسي": 14, "صنف خاص": 3, "قشطوطة رز بحليب و مانجو": 15, "قشطوطة رز بحليب و نوتيلا": 16, "موس سنيكرز": 14, "قطعة كيك فراولة vip": 14, "قطعة تشيز توت دائري": 14, "قطعة ترايفل مانجو": 14, "سوفلية شوكولا": 14, "قطع كيك بلاك فورست": 14, "روزبيري تشيز": 14, "قطعة كيك نوتيلا": 14, "ميني براونيز": 14, "قطعة كيك التفاح والبسكوت": 14, "تارت ملفيه فراولة": 14, "قطعة مانجو فانيليا": 14, "قطعة فراولة فانيليا": 14, "تارت راسبيري صغير": 10, "ماريتوزو سادة": 10.5, "كيك سويسرول شوكولا": 6, "حلا الهبة بالنارجين": 14, "كيك كان يوزو": 17, "كيك كان مانجو": 17, "كيك كان كراميل": 17, "كيك كان ستروبري": 17, "كيك كان كرانبيري": 17, "كيك كان بلاك بيري": 17, "كيك كان كاروت سولتي": 17, "كيك كان ماتيلدا شوكلت": 17, "قطعة ماتيلدا كيك": 16, "قطعة كيك لابوبو": 29, "كيك كان اورانج": 17, "قطعة تشيز اوريو مستطيلة": 14, "علبة سنيكرز هوني كيك": 17, "علبة كيندر هوني كيك": 17, "تشيز كيك ياباني": 14, "تشيز كيك توت مثلث": 14, "قطعة اورانج شوكلت كيك": 15, "قطعة كيك باونتي": 14, "قطعة كيك فيريرو روشيه": 15, "رافيلو مون لايت قطعة": 14, "علبة تراميسو كيك": 14, 
+
+  // قسم المشروبات
+  "ديتوكس صن شاين": 18, "ريد فيجن ديتوكس": 18, "سبرينغ ديتوكس": 18, "عصير برتقال فريش": 6, "ديتوكس اناناس": 16, "ديتوكس الصيف": 10, "ماتشا سويت لاتيه": 16, "شاي احمر": 4, "اسبريسو": 9, "شاي اخضر ليمون/نعناع": 4, "كباتشينو": 11, "شاي كرك": 7, "سبانيش لاتيه": 13, "ايس تي ريد بيري": 12, "فلات وايت": 12, "بابونج": 5, "كوفي لاتيه": 12, "ايس تي خوخ": 12, "موكا كافي": 12, "موهيتو بلوبيري": 12, "هوت شوكلت": 12, "موهيتو ريدبيري": 12, "ميكاتو": 11, "موهيتو بطيخ": 12, "كورتادو": 12, "إضافة نكهة": 4, "قهوة تركي": 11, "إضافة كريمة": 4, "هوت ماتشا فانيليا او وايت موكا": 16, "قهوة اليوم": 10, "V60": 16, "كوب ماء حار": 2, "نسكافيه حليب": 4, "كوب ثلج كبير": 5, "ماتشا لاتيه ساخن": 16, "كوب ثلج صغير": 4, "فراباتشينو فانيلا / كراميل / شوكلت": 16, "ثلج بدون كوب": 3, "امريكانو": 11, "هوت شوكلت الملكة بالمارشميلو": 15, "امريكانو مبخر": 11, "قهوة سعودية": 7, "ايس امريكانو": 11, "قارورة عصير طبيعي بالالياف - برتقال مع الجزر": 8.5, "ايس وايت موكا": 14, "غازيات 250 مل": 1, "ايس سبانيش لاتيه": 14, "كود رد 250 مل": 7, "ايس لاتيه": 14, "زجاجة موية 330 ملي": 2, "ايس موكا": 14, "عصير المراعي 200 ملي برتقال": 3, "ايس شوكلت": 13, "عصير المراعي 200 ملي مشكل": 3, "ايس كراميل ميكاتو": 14, "عصير المراعي 200 ملي توت": 3, "ايس شيكين فانيلا": 14, "عصير المراعي 200 ملي تفاح": 3, "ايس شيكين وايت موكا": 14, "عصير المراعي 200 ملي مانجو": 3, "ايس فراباتشينو": 14, "قارورة ماء 0.6 مل": 3, "ثلاجة قهوة عربي سعودية": 36, "ميرندا مشروب غازي حمضيات": 5, "كوب كركديه مع الثلج": 7, "حمضيات ميرندا 330 عرض": 5, "كود ريد 185 ملي": 7, "ميرندا 242 ميلي": 1, "هوت وايت موكا": 13, "ميرندا برتقال 245 ملي": 1, "ايس ماتشا فانيليا او وايت موكا": 16, "ديو ماونتن 245 ملي": 1, "هوت شوكلت 200 غرام": 16, "قمر الدين": 1, "ثلاجة قهوة عربي خاصة كلية": 16,
+
+  // قسم السندويشات والسلطات
+  "باربكيو تشكن برجر": 18, "علبة سلطة الجرجير": 14, "سلطة البطاطا الحلوة مع الشمندر": 16, "علبة سلطة سيزر": 11.5, "سلطة يوناني": 21, "علبة فتوش": 9, "سلطة المعكرونة الايطالي": 16, "علبة تبولة": 9, "ساندوتش تشكن ترياكي": 20, "وجبة زهره بالطحينة": 9, "بار خضار": 16, "صامولي حلوم محمص": 12.99, "فيليه زنجر": 12.99, "ساندويش جبنة حلوم شاربون": 12.99, "ساندوتش جمبري مقلي": 19.5, "سميت الاجبان الثلاثة": 12.99, "تورتيلا دجاج تكا": 10.99, "ميني شيش طاووق": 12.99, "ميني زنجر ساندويش": 12.99, "ساندويش ميني فلافل": 12.99, "شباته بر": 12.99, "علبة حمص": 9, "علبة متبل": 9, "علبة بابا غنوج": 9, "كلوب ساندوتش حلوم مشوي و زعتر": 10, "كلوب دجاج مكسيكي": 10.99, "ساندويش سيزر": 16, "راب جبنة الحلوم و القشقوان و الزعتر": 15, "سندويش تورتيلا دجاج سبايسي": 12.99, "ساندويش تشيباتا جبن": 11.5, "تورتيلا فلافل": 10, "ساندويش بيض": 9.75, "سندويش تورتيلا بالدجاج": 12.99, "سندويش تونا ميني": 12.99, "سندويش فاهيتا": 10.99, "سندويش شاورما": 15, "سندويش ديك رومي ميني": 12.99, "تشكن كركرز": 10, "ساندوتش فلافل بخلطة الطحينة": 7.5, "ساندويتش زنجر فيليه": 17, "كلوب فوكاشيا دجاج": 10.99, "صوص زبادي": 4, "سلطة الحلوم مع الرمان": 17, "ساندوتش البيض و التركي": 15,
+
+  // قسم الوجبات
+  "مسخن أردني": 18, "مكرونة نودلز صيني": 16, "وجبة سمك بروشيت": 18, "كرات البطاطس بالكريمة": 15, "وجبة رز برياني مع الدجاج 450 غرام": 18, "دجاج تكا مسالا مع الارز": 18, "بشميل اللحم": 18, "بشميل دجاج": 18, "لازانيا اللحم": 18, "لازانيا دجاج": 18, "سباغيتي الفريدو": 18, "وجبة كشري": 18, "مكرونة بولونيز دجاج": 18, "فتة باذنجان": 16, "وجبة كباب دجاج مع الارز": 18, "تكا فرايز": 15, "كرات دجاج مع صوص الشيدر": 14, "ديناميت شرمب": 19, "سوشي كرامبل": 40, "اصابع الدجاج والجبنة": 15, "شيش بالصوص الايطالي": 15.5, "تشكن فرايز 2": 18.5, "رادش مشروم فرايز": 15.5, "اكسترا صوص": 3, "مكرونة بنا كرسبي": 15, "باكت دجاج ناشفل كرسبي": 12.5, "تشيكن سوفت بان بالشوفان": 15.5, "تشيز سوفت بان بالشوفان": 15, "مكرونة بيستو بالدجاج": 18, "دجاج صيني": 14, "سوشي": 40, "بطاطا حارة": 15, "تشكن فرايز": 15,
+
+  // قسم المخبوزات
+  "علبة حلا مالح خشخش": 14, "علبة شريط مكسرات 6 حبة": 9.25, "كروسان الجبنة": 4.75, "قطعة انكليش كيك شوكولا - مغلفة": 9.25, "علبة بسكوت بالتمر صغير": 7.84, "حبة معمول بر سميد بالتمر مغلفة": 9.25, "قطعة انكليش كيك فانيليا - مغلفة": 9.25, "مفن كيك مغلف": 8, "بيتزا ايطالي نابوليتانا 80 غم": 8, "سندويش دجاج مع الجبن الشيدر": 8, "ليوناردو كوكيز تشيوي": 8, "دانيش التفاح مع الجوز": 8, "دانيش بالفوندان": 8, "دانيش شوكلا نوتيلا و اللوز": 8, "دانيش فواكة صغيرة": 8, "دانيش فواكة وردة": 8, "دانيش فواكهة دائري": 8, "خبز الكيتو": 3.25, "حبة كروسان جبن مغلفة": 3.5, "حبة مثلث مغلفة": 2.75, "حبة بيتزا مغلفة": 2.5, "حبة فطيرة جبن مستطيلة مغلفة": 3, "فطيرة خضار مستطيل مغلف": 3, "كيك سويسرول": 3, "كيك سويسرول فراولة مغلفة": 3, "فطيرة الزعتر المغلفة": 3, "صامولي جبن سائل مغلف": 3, "فطيرة جبن كريم مغلفة": 3, "سميت بالسمسم دائري": 3, "حبة معمول سميد بالتمر مغلفة": 3, "علبة مذاق الملكة لوتس مقرمش 200": 9, "اصابع موالح 250 غم": 6, "كيس باتون ساليه - سادة": 7, "كيس باتون ساليه - بالحبة السوداء": 7, "كيس باتون ساليه - روز ميري": 7, "كيس ساليزون بالشطة": 7, "كيس ساليزون بالسمسم": 7, "بتفور شوكولا فستق": 11.01, "بيتزا مصري": 15, "كروسان فيونكة": 10.99, "كروسان فيونكة راسبيري": 10.99, "بوبو شيوي كوكيز": 10.99, "علبة بقلاوة فاخرة سكر اقل صغير": 20.25, "علبة معمول مشكل 250": 23.49, "شابورة فاخرة بالحليب": 11.5, "الاسكتلندي": 15, "مناقيش توشكا": 15, "مناقيش لحمة ناعمة مع الخضار": 15, "مناقيش محمرة و قشقوان": 15, "مناقيش لبنة و زيتون": 15, "مناقيش جبنة حلوم": 15, "مناقيش بيض بالجبن": 15, "مناقيش لبنة بالعسل": 12.99, "مناقيش زعتر": 11.99, "مناقيش زعتر و لبنة": 10.99, "مناقيش محمرة": 10.99, "مناقيش جبن شامية": 10.99,
+
+  // قسم التوزيعات والحلويات المعبأة
+  "علبة سلطة فواكة حجم ميني 2": 18, "علبة اناناس قطع طازجة كبيرة": 18, "علبة مانجو قطع طازجة كبيرة": 18, "علبة حبحب قطع طازجة كبيرة": 10, "علبة كنتالوب قطع طازجة كبيرة": 10, "علبة فراولة قطع طازجة كبيرة": 18, "علبة رمان طازجة كبيرة": 8.5, "علبة عنب احمر طازجة كبيرة": 10, "بوب كورن شوكولا بيضاء": 14, "علبة دراجيه لوز صغير": 14, "علبة راسبيري مالتيزر": 19.75, "علبة مارشميلو فراولة": 19.75, "علبة مارشميلو راسبيري": 19.75, "علبة مارشميلو فانيليا": 14, "علبة دراجيه القهوة المحمصة صغير": 19.75, "علبة مارشميلو مانجو": 19.75, "علبة دراجيه القهوة المحمصة 85 غم": 18, "علبة دراجيه راسبيري بالبندق صغير": 18, "علبة براونيز شوكلا صغير": 19.75, "بريتزل بالشوكولاته": 14.75, "بريتزل بالشوكولا البيضاء": 14.75, "بريتزل شوكولا راسبيري": 14.75, "علبة دراجيه البندق المحمص صغير": 19.75, "علبة دراجيه كراميل بالبندق المحمص": 19.75, "علبة دراجيه راسبيري بالبندق 80 غرام": 16, "علبة دراجيه كراميل": 16, "علبة براونيز شوكلا": 14, "ميلك شوكلت - امبريلا": 5, "علبة مالتيزر": 14.8, "علبة شوكولا مالتيزر بيضاء": 14.8, "كيس مالتيزر مشكل": 5, "كيس بوب كورن مشكل": 5, "بيوتيل كوفي": 6.99, "شمع فشاش ميني حبه واحده": 6, "شمعه مع كتابه كريمه": 3.5, "حبة شوكولا دارك": 2, "ون قيفت فلاور": 14, "كيس روزبيري كراميل": 5, "راسبيري كراميل": 5, "ستروبيري كراميل": 5, "كراميل الملكة": 10, "ون فلاور بوكيه": 19, "بار شوكولا كنافة بالفستق": 10.5, "توزيعة الحقيبة": 5, "بيوتيل كراميل": 5, "حبة سوفت براونيز": 7.85, "علبة مارشميلو زعفران": 15
+};
+
+// رقم هاتف افتراضي للتطبيق على الواتساب 
+const number = "0537357792"; 
+
+function updateTotal(){
+  const checks = document.querySelectorAll("input[type=checkbox]");
+  let total = 0, count = 0;
+  checks.forEach(ch=>{
+    if(ch.checked && prices[ch.value]){
+      total += prices[ch.value];
+      count++;
+    }
+  });
+  // تنسيق الإجمالي ليكون برقمين بعد الفاصلة
+  document.getElementById("total").textContent = total.toFixed(2) + " ر.س";
+  document.getElementById("count").textContent = count;
+}
+
+document.querySelectorAll("input[type=checkbox]").forEach(ch=>{
+  ch.addEventListener("change",updateTotal);
+});
+
+function sendOrder(){
+  const name = document.getElementById("name").value.trim();
+  const room = document.getElementById("room").value.trim();
+  const pay = document.getElementById("payment").value;
+  const checks = document.querySelectorAll("input[type=checkbox]:checked");
+  if(!name || !room){alert("الرجاء كتابة الاسم ورقم القاعة.");return;}
+  if(checks.length===0){alert("الرجاء اختيار صنف واحد على الأقل لإرسال الطلب.");return;}
+  
+  let total=0;
+  let itemsList = checks.length > 0 ? checks.length + ' أصناف:' : 'لا توجد أصناف.';
+  
+  let msg = `طلب جديد من داخل الكلية:%0Aالاسم: ${name}%0Aالقاعة: ${room}%0Aالدفع: ${pay}%0A%0Aالأصناف (${checks.length}):%0A`;
+  
+  checks.forEach(ch=>{
+    const price = prices[ch.value];
+    if (price) {
+        total += price;
+        msg += `- ${ch.value} (${price.toFixed(2)} ر.س)%0A`;
+    }
+  });
+  
+  msg += `%0Aالإجمالي: ${total.toFixed(2)} ر.س%0Aشكراً لطلبكم من مذاق الملكة! ❤️`;
+  
+  // تحويل الرسالة لـ URL-safe قبل الفتح
+  const encodedMsg = encodeURIComponent(msg);
+  
+  window.open(`https://wa.me/${number}?text=${encodedMsg}`,'_blank');
+}
+
+// تحديث الإجمالي عند تحميل الصفحة
+window.onload = updateTotal; 
+</script>
+
+</body>
+</html>
